@@ -1,0 +1,24 @@
+warp0-neb Binary Distribution License
+Copyright (c) 2026 warp0. All rights reserved.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of
+the compiled warp0-neb binaries, HiveOS integration scripts, and accompanying
+documentation (the "Software"), to download, install, run, and redistribute the
+unmodified Software archive for cryptocurrency mining purposes, subject to the
+following conditions:
+
+1. No Modification or Reverse Engineering: You may not modify, patch,
+   disassemble, decompile, or attempt to bypass or alter the built-in developer
+   fee mechanism of the Software.
+2. Redistribution: If you redistribute the Software (including via mining OS
+   repositories or mirrors), you must redistribute the original unmodified
+   archive and retain this license notice and SHA256 checksums.
+3. Official NEB Reference Components: Portions of the reference verification
+   code are derived from the open-source Neural Engine Byte (NEB) reference
+   implementation (SilasEigen/neb).
+4. Disclaimer of Warranty: THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY
+   OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE
+   WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+   NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE
+   LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THE USE OF
+   THE SOFTWARE.
